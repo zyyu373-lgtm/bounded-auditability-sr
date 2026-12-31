@@ -1,0 +1,486 @@
+{
+ "S22/T1": {
+  "evidence": [
+   "S22/candidate",
+   "S22/included",
+   "S22/random",
+   "S22/tx",
+   "S22/type"
+  ],
+  "link": {
+   "abstract": "PMID 26275735 Methods 术前放化疗对照化疗",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.22",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Induction chemoradiation in stage IIIA/N2 non-small-cell lung cancer: a phase 3 randomised trial",
+   "trial": 22,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": true,
+   "oldarm": false,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": true
+  }
+ },
+ "S24/P4": {
+  "evidence": [
+   "S24/candidate",
+   "S24/included",
+   "S24/population",
+   "S24/random",
+   "S24/tx",
+   "S24/type"
+  ],
+  "link": {
+   "abstract": "PMID 29502374 Methods 突变86例，厄洛替尼组43例",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.24",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "[A randomized controlled study of erlotinib versus pemetrexed combined with cisplatin in neoadjuvant therapy of stage IIIA EGFR-mutant lung adenocarcinoma]",
+   "trial": 24,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": true,
+   "endo": true,
+   "oldarm": true,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": false
+  }
+ },
+ "S24/T2": {
+  "evidence": [
+   "S24/candidate",
+   "S24/included",
+   "S24/population",
+   "S24/random",
+   "S24/tx",
+   "S24/type"
+  ],
+  "link": {
+   "abstract": "PMID 29502374 Methods 突变86例，厄洛替尼组43例",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.24",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "[A randomized controlled study of erlotinib versus pemetrexed combined with cisplatin in neoadjuvant therapy of stage IIIA EGFR-mutant lung adenocarcinoma]",
+   "trial": 24,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": true,
+   "oldarm": false,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": true
+  }
+ },
+ "S31/T2": {
+  "evidence": [
+   "S31/candidate",
+   "S31/included",
+   "S31/population",
+   "S31/tx",
+   "S31/type"
+  ],
+  "link": {
+   "abstract": "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.31",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Efficacy of erlotinib as neoadjuvant regimen in EGFR-mutant locally advanced non-small cell lung cancer patients",
+   "trial": 31,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": true,
+   "oldarm": true,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": true
+  }
+ },
+ "S33/T2": {
+  "evidence": [
+   "S33/candidate",
+   "S33/included",
+   "S33/tx",
+   "S33/type"
+  ],
+  "link": {
+   "abstract": "PMID 27566586 摘要 Endostar 联合化疗，类别另判",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.33",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Combining antiangiogenic therapy with neoadjuvant chemotherapy increases treatment efficacy in stage IIIA (N2) non-small cell lung cancer without increasing adverse effects",
+   "trial": 33,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": false,
+   "arm": false,
+   "endo": true,
+   "oldarm": false,
+   "random": false,
+   "record": false,
+   "strict": false,
+   "swap": true,
+   "title": false
+  }
+ },
+ "S35/P4": {
+  "evidence": [
+   "S35/candidate",
+   "S35/included",
+   "S35/population",
+   "S35/random",
+   "S35/tx",
+   "S35/type"
+  ],
+  "link": {
+   "abstract": "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.35",
+   "direct": false,
+   "group": "化疗",
+   "name": "EMERGING-CTONG 1103",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Erlotinib versus gemcitabine plus cisplatin as neoadjuvant treatment of stage IIIA-N2 EGFR-mutant non-small-cell lung cancer (EMERGING-CTONG 1103): a randomized phase II study",
+   "trial": 35,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": true,
+   "endo": true,
+   "oldarm": true,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": false
+  }
+ },
+ "S35/T2": {
+  "evidence": [
+   "S35/candidate",
+   "S35/included",
+   "S35/population",
+   "S35/random",
+   "S35/tx",
+   "S35/type"
+  ],
+  "link": {
+   "abstract": "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.35",
+   "direct": false,
+   "group": "化疗",
+   "name": "EMERGING-CTONG 1103",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Erlotinib versus gemcitabine plus cisplatin as neoadjuvant treatment of stage IIIA-N2 EGFR-mutant non-small-cell lung cancer (EMERGING-CTONG 1103): a randomized phase II study",
+   "trial": 35,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": true,
+   "oldarm": false,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": true
+  }
+ },
+ "S36/P4": {
+  "evidence": [
+   "S36/candidate",
+   "S36/included",
+   "S36/population",
+   "S36/random",
+   "S36/tx",
+   "S36/type"
+  ],
+  "link": {
+   "abstract": "PMID 36823150 更新报告入组与治疗，沿用母试验",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.36 + 同名试验题名",
+   "direct": false,
+   "group": "化疗",
+   "name": "EMERGING-CTONG 1103",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Erlotinib versus gemcitabine plus cisplatin as neoadjuvant treatment of stage IIIA-N2 EGFR-mutant non-small-cell lung cancer: final overall survival analysis of the EMERGING-CTONG 1103 randomised phase II trial",
+   "trial": 35,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": true,
+   "endo": true,
+   "oldarm": true,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": false
+  }
+ },
+ "S36/T2": {
+  "evidence": [
+   "S36/candidate",
+   "S36/included",
+   "S36/population",
+   "S36/random",
+   "S36/tx",
+   "S36/type"
+  ],
+  "link": {
+   "abstract": "PMID 36823150 更新报告入组与治疗，沿用母试验",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.36 + 同名试验题名",
+   "direct": false,
+   "group": "化疗",
+   "name": "EMERGING-CTONG 1103",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Erlotinib versus gemcitabine plus cisplatin as neoadjuvant treatment of stage IIIA-N2 EGFR-mutant non-small-cell lung cancer: final overall survival analysis of the EMERGING-CTONG 1103 randomised phase II trial",
+   "trial": 35,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": true,
+   "oldarm": false,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": true
+  }
+ },
+ "S42/T2": {
+  "evidence": [
+   "S42/candidate",
+   "S42/included",
+   "S42/tx",
+   "S42/type"
+  ],
+  "link": {
+   "abstract": "PMID 29217088 Methods 手术后辅助厄洛替尼",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.42",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "Induction cisplatin docetaxel followed by surgery and erlotinib in non-small cell lung cancer",
+   "trial": 42,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": false,
+   "oldarm": true,
+   "random": false,
+   "record": false,
+   "strict": false,
+   "swap": false,
+   "title": false
+  }
+ },
+ "S46/D2": {
+  "evidence": [
+   "S46/candidate",
+   "S46/included",
+   "S46/observational",
+   "S46/tx",
+   "S46/type"
+  ],
+  "link": {
+   "abstract": "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.46",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "An open, observational, three-arm clinical study of 2-3 cycles of treatment as neoadjuvant therapy in operable locally advanced non-small cell lung cancer: an interim analysis",
+   "trial": 46,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": true,
+   "endo": true,
+   "oldarm": true,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": true
+  }
+ },
+ "S46/T2": {
+  "evidence": [
+   "S46/candidate",
+   "S46/included",
+   "S46/observational",
+   "S46/tx",
+   "S46/type"
+  ],
+  "link": {
+   "abstract": "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例",
+   "arm": "C 化疗候选",
+   "basis": "Sorin Results ¶2–5 ref.46",
+   "direct": false,
+   "group": "化疗",
+   "name": "引文代理键",
+   "outcomes": {
+    "R0": "未知，未核森林图、更新替代及时点权重",
+    "不良事件": "未知，未核森林图、更新替代及时点权重",
+    "主要病理缓解": "未知，未核森林图、更新替代及时点权重",
+    "切除": "未知，未核森林图、更新替代及时点权重",
+    "总生存": "未知，未核森林图、更新替代及时点权重",
+    "无事件生存": "未知，未核森林图、更新替代及时点权重",
+    "病理完全缓解": "未知，未核森林图、更新替代及时点权重"
+   },
+   "title": "An open, observational, three-arm clinical study of 2-3 cycles of treatment as neoadjuvant therapy in operable locally advanced non-small cell lung cancer: an interim analysis",
+   "trial": 46,
+   "type": "论文"
+  },
+  "status": {
+   "alltime": true,
+   "arm": false,
+   "endo": true,
+   "oldarm": false,
+   "random": true,
+   "record": true,
+   "strict": true,
+   "swap": true,
+   "title": false
+  }
+ }
+}

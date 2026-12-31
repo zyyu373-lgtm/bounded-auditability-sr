@@ -1,0 +1,6043 @@
+{
+ "active": {
+  "S0/D2": {
+   "origin": "0.4",
+   "sources": [
+    [
+     1,
+     "Sorin 38512301 结构摘要 Study Selection"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/D3": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection retrospective"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/D5": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection abstracts + 2023 meetings"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/D6": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection publication types"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/P4": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection EGFR only 节选"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/T1": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection radiotherapy"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/T2": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection molecular targeted"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S0/T3": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin 38512301 Selection immune monotherapy"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S10/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.10"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S10/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.10"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S10/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.10"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S11/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.11"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S11/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.11"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S11/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.11"
+    ]
+   ],
+   "value": "会议",
+   "version": "0.5"
+  },
+  "S21/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.21"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S21/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.21"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S21/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.21"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S22/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.22"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S22/contrast": {
+   "origin": "0.5",
+   "sources": [
+    [
+     1,
+     "PMID 26275735 Methods"
+    ]
+   ],
+   "value": [
+    "放化疗，含44 Gy放疗",
+    "术前单纯化疗"
+   ],
+   "version": "0.5"
+  },
+  "S22/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.22"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S22/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.22 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S22/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.22 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 26275735 Methods 术前放化疗对照化疗"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "CRT",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S22/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.22"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S23/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.23"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S23/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.23"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S23/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.23 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S23/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.23"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S24/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.24"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S24/contrast": {
+   "origin": "0.5",
+   "sources": [
+    [
+     1,
+     "PMID 29502374 Methods"
+    ]
+   ],
+   "value": [
+    "厄洛替尼",
+    "培美曲塞加顺铂"
+   ],
+   "version": "0.5"
+  },
+  "S24/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.24"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S24/population": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.24 title，候选总体，仅作线索"
+    ],
+    [
+     1,
+     "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+    ]
+   ],
+   "value": "only",
+   "version": "0.5"
+  },
+  "S24/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.24 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S24/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.24 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "target",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S24/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.24"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S25/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.25"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S25/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.25"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S25/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.25"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S26/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.26"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S26/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.26"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S26/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.26"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S27/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.27"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S27/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.27"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S27/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.27"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S28/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.28"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S28/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.28"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S28/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.28"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S29/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.29"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S29/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.29"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S29/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.29"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S30/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.30"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S30/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.30"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S30/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.30"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S31/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.31"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S31/contrast": {
+   "origin": "0.5",
+   "sources": [
+    [
+     1,
+     "PMID 31885349 Method"
+    ]
+   ],
+   "value": [
+    "突变组厄洛替尼",
+    "野生型含顺铂双药"
+   ],
+   "version": "0.5"
+  },
+  "S31/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.31"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S31/population": {
+   "origin": "0.4",
+   "sources": [
+    [
+     1,
+     "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+    ]
+   ],
+   "value": "mixed",
+   "version": "0.5"
+  },
+  "S31/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.31 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "target",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S31/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.31"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S32/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.32"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S32/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.32"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S32/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.32"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S33/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.33"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S33/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.33"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S33/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     1,
+     "PMID 27566586 摘要 Endostar 联合化疗，类别另判"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "endo",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S33/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.33"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S34/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.34"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S34/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.34"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S34/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.34"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S35/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.35"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S35/contrast": {
+   "origin": "0.5",
+   "sources": [
+    [
+     1,
+     "PMID 31194613 Patients and Methods"
+    ]
+   ],
+   "value": [
+    "厄洛替尼",
+    "吉西他滨加顺铂"
+   ],
+   "version": "0.5"
+  },
+  "S35/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.35"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S35/population": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.35 title，候选总体，仅作线索"
+    ],
+    [
+     1,
+     "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+    ]
+   ],
+   "value": "only",
+   "version": "0.5"
+  },
+  "S35/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.35 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S35/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.35 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "target",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S35/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.35"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S36/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.36"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S36/contrast": {
+   "origin": "0.5",
+   "sources": [
+    [
+     1,
+     "PMID 36823150 Abstract，更新"
+    ]
+   ],
+   "value": [
+    "厄洛替尼",
+    "吉西他滨加顺铂"
+   ],
+   "version": "0.5"
+  },
+  "S36/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.36"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S36/population": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.36 title，候选总体，仅作线索"
+    ],
+    [
+     1,
+     "PMID 36823150 更新报告入组与治疗，沿用母试验"
+    ]
+   ],
+   "value": "only",
+   "version": "0.5"
+  },
+  "S36/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.36 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S36/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.36 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 36823150 更新报告入组与治疗，沿用母试验"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "target",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S36/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.36"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S37/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.37"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S37/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.37"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S37/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.37"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S38/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.38"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S38/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.38"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S38/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.38"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S39/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.39"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S39/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.39"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S39/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.39 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S39/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.39"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S40/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.40"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S40/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.40"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S40/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.40"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S41/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.41"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S41/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.41"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S41/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.41"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S42/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.42"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S42/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.42"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S42/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.42 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 29217088 Methods 手术后辅助厄洛替尼"
+    ]
+   ],
+   "value": [
+    "C",
+    "post",
+    "target",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S42/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.42"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S43/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.43"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S43/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.43"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S43/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.43"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S44/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.44"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S44/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.44"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S44/random": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.44 title"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S44/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.44"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S45/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.45"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S45/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.45"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S45/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.45"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S46/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.46"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S46/contrast": {
+   "origin": "0.5",
+   "sources": [
+    [
+     1,
+     "PMID 36059450 Methods，手术集"
+    ]
+   ],
+   "value": [
+    "靶向组",
+    "化疗组"
+   ],
+   "version": "0.5"
+  },
+  "S46/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.46"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S46/observational": {
+   "origin": "0.4",
+   "sources": [
+    [
+     0,
+     "CSV ref.46 title，按手册映射"
+    ],
+    [
+     1,
+     "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S46/tx/primary": {
+   "origin": "0.4",
+   "sources": [
+    [
+     1,
+     "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+    ]
+   ],
+   "value": [
+    "A",
+    "pre",
+    "target",
+    "arm"
+   ],
+   "version": "0.5"
+  },
+  "S46/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.46"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S47/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.47"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S47/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.47"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S47/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.47"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S48/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.48"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S48/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.48"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S48/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.48"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S49/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.49"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S49/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.49"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S49/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.49"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S50/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.50"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S50/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.50"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S50/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.50"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S51/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.51"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S51/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.51"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S51/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.51"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S52/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.52"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S52/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.52"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S52/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.52"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S53/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.53"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S53/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.53"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S53/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.53"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S54/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.54"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S54/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.54"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S54/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.54"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S55/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.55"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S55/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.55"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S55/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.55"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S56/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.56"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S56/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.56"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S56/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.56"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S57/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.57"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S57/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.57"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S57/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.57"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S58/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.58"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S58/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.58"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S58/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.58"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S59/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.59"
+    ]
+   ],
+   "value": "C",
+   "version": "0.5"
+  },
+  "S59/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.59"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S59/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.59"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S60/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.60"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S60/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.60"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S60/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.60"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  },
+  "S61/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.61"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S61/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.61"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S61/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.61"
+    ]
+   ],
+   "value": "会议",
+   "version": "0.5"
+  },
+  "S62/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.62"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S62/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.62"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S62/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.62"
+    ]
+   ],
+   "value": "会议",
+   "version": "0.5"
+  },
+  "S63/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.63"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S63/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.63"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S63/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.63"
+    ]
+   ],
+   "value": "会议",
+   "version": "0.5"
+  },
+  "S64/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.64"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S64/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.64"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S64/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.64"
+    ]
+   ],
+   "value": "会议",
+   "version": "0.5"
+  },
+  "S65/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.65"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S65/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.65"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S65/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.65"
+    ]
+   ],
+   "value": "会议",
+   "version": "0.5"
+  },
+  "S8/candidate": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.8"
+    ]
+   ],
+   "value": "?",
+   "version": "0.5"
+  },
+  "S8/included": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.8"
+    ]
+   ],
+   "value": true,
+   "version": "0.5"
+  },
+  "S8/type": {
+   "origin": "0.4",
+   "sources": [
+    [
+     2,
+     "Sorin Results ¶2–5 ref.8"
+    ]
+   ],
+   "value": "论文",
+   "version": "0.5"
+  }
+ },
+ "grid": {
+  "S10/D2": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S10/D3": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S10/D5": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/D5",
+    "S10/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S10/D6": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/D6",
+    "S10/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S10/P4": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S10/T1": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S10/T2": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S10/T3": {
+   "grade": null,
+   "paths": [
+    "S10/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S11/D2": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S11/D3": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S11/D5": {
+   "grade": 2,
+   "paths": [
+    "S11/included",
+    "S0/D5",
+    "S11/type"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S11/type"
+   ]
+  },
+  "S11/D6": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/D6",
+    "S11/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S11/P4": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S11/T1": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S11/T2": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S11/T3": {
+   "grade": null,
+   "paths": [
+    "S11/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S21/D2": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S21/D3": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S21/D5": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/D5",
+    "S21/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S21/D6": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/D6",
+    "S21/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S21/P4": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S21/T1": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S21/T2": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S21/T3": {
+   "grade": null,
+   "paths": [
+    "S21/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S22/D2": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S22/D3": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S22/D5": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/D5",
+    "S22/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S22/D6": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/D6",
+    "S22/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S22/P4": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S22/T1": {
+   "grade": 1,
+   "paths": [
+    "S22/included",
+    "S0/T1",
+    "S22/tx/primary"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S22/tx/primary"
+   ]
+  },
+  "S22/T2": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S22/T3": {
+   "grade": null,
+   "paths": [
+    "S22/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S23/D2": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S23/D3": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S23/D5": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/D5",
+    "S23/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S23/D6": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/D6",
+    "S23/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S23/P4": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S23/T1": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S23/T2": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S23/T3": {
+   "grade": null,
+   "paths": [
+    "S23/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S24/D2": {
+   "grade": null,
+   "paths": [
+    "S24/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S24/D3": {
+   "grade": null,
+   "paths": [
+    "S24/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S24/D5": {
+   "grade": null,
+   "paths": [
+    "S24/included",
+    "S0/D5",
+    "S24/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S24/D6": {
+   "grade": null,
+   "paths": [
+    "S24/included",
+    "S0/D6",
+    "S24/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S24/P4": {
+   "grade": 1,
+   "paths": [
+    "S24/included",
+    "S0/P4",
+    "S24/population"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S24/population"
+   ]
+  },
+  "S24/T1": {
+   "grade": null,
+   "paths": [
+    "S24/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S24/T2": {
+   "grade": 1,
+   "paths": [
+    "S24/included",
+    "S0/T2",
+    "S24/tx/primary"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S24/tx/primary"
+   ]
+  },
+  "S24/T3": {
+   "grade": null,
+   "paths": [
+    "S24/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S25/D2": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S25/D3": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S25/D5": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/D5",
+    "S25/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S25/D6": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/D6",
+    "S25/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S25/P4": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S25/T1": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S25/T2": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S25/T3": {
+   "grade": null,
+   "paths": [
+    "S25/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S26/D2": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S26/D3": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S26/D5": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/D5",
+    "S26/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S26/D6": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/D6",
+    "S26/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S26/P4": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S26/T1": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S26/T2": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S26/T3": {
+   "grade": null,
+   "paths": [
+    "S26/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S27/D2": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S27/D3": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S27/D5": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/D5",
+    "S27/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S27/D6": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/D6",
+    "S27/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S27/P4": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S27/T1": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S27/T2": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S27/T3": {
+   "grade": null,
+   "paths": [
+    "S27/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S28/D2": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S28/D3": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S28/D5": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/D5",
+    "S28/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S28/D6": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/D6",
+    "S28/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S28/P4": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S28/T1": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S28/T2": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S28/T3": {
+   "grade": null,
+   "paths": [
+    "S28/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S29/D2": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S29/D3": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S29/D5": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/D5",
+    "S29/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S29/D6": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/D6",
+    "S29/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S29/P4": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S29/T1": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S29/T2": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S29/T3": {
+   "grade": null,
+   "paths": [
+    "S29/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S30/D2": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S30/D3": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S30/D5": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/D5",
+    "S30/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S30/D6": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/D6",
+    "S30/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S30/P4": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S30/T1": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S30/T2": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S30/T3": {
+   "grade": null,
+   "paths": [
+    "S30/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S31/D2": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S31/D3": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S31/D5": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/D5",
+    "S31/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S31/D6": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/D6",
+    "S31/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S31/P4": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/P4",
+    "S31/population"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S31/T1": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S31/T2": {
+   "grade": 1,
+   "paths": [
+    "S31/included",
+    "S0/T2",
+    "S31/tx/primary"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S31/tx/primary"
+   ]
+  },
+  "S31/T3": {
+   "grade": null,
+   "paths": [
+    "S31/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S32/D2": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S32/D3": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S32/D5": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/D5",
+    "S32/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S32/D6": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/D6",
+    "S32/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S32/P4": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S32/T1": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S32/T2": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S32/T3": {
+   "grade": null,
+   "paths": [
+    "S32/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S33/D2": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S33/D3": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S33/D5": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/D5",
+    "S33/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S33/D6": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/D6",
+    "S33/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S33/P4": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S33/T1": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S33/T2": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/T2",
+    "S33/tx/primary"
+   ],
+   "reason": "药物归类待定",
+   "state": "U",
+   "witnesses": []
+  },
+  "S33/T3": {
+   "grade": null,
+   "paths": [
+    "S33/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S34/D2": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S34/D3": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S34/D5": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/D5",
+    "S34/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S34/D6": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/D6",
+    "S34/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S34/P4": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S34/T1": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S34/T2": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S34/T3": {
+   "grade": null,
+   "paths": [
+    "S34/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S35/D2": {
+   "grade": null,
+   "paths": [
+    "S35/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S35/D3": {
+   "grade": null,
+   "paths": [
+    "S35/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S35/D5": {
+   "grade": null,
+   "paths": [
+    "S35/included",
+    "S0/D5",
+    "S35/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S35/D6": {
+   "grade": null,
+   "paths": [
+    "S35/included",
+    "S0/D6",
+    "S35/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S35/P4": {
+   "grade": 1,
+   "paths": [
+    "S35/included",
+    "S0/P4",
+    "S35/population"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S35/population"
+   ]
+  },
+  "S35/T1": {
+   "grade": null,
+   "paths": [
+    "S35/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S35/T2": {
+   "grade": 1,
+   "paths": [
+    "S35/included",
+    "S0/T2",
+    "S35/tx/primary"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S35/tx/primary"
+   ]
+  },
+  "S35/T3": {
+   "grade": null,
+   "paths": [
+    "S35/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S36/D2": {
+   "grade": null,
+   "paths": [
+    "S36/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S36/D3": {
+   "grade": null,
+   "paths": [
+    "S36/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S36/D5": {
+   "grade": null,
+   "paths": [
+    "S36/included",
+    "S0/D5",
+    "S36/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S36/D6": {
+   "grade": null,
+   "paths": [
+    "S36/included",
+    "S0/D6",
+    "S36/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S36/P4": {
+   "grade": 1,
+   "paths": [
+    "S36/included",
+    "S0/P4",
+    "S36/population"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S36/population"
+   ]
+  },
+  "S36/T1": {
+   "grade": null,
+   "paths": [
+    "S36/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S36/T2": {
+   "grade": 1,
+   "paths": [
+    "S36/included",
+    "S0/T2",
+    "S36/tx/primary"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S36/tx/primary"
+   ]
+  },
+  "S36/T3": {
+   "grade": null,
+   "paths": [
+    "S36/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S37/D2": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S37/D3": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S37/D5": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/D5",
+    "S37/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S37/D6": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/D6",
+    "S37/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S37/P4": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S37/T1": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S37/T2": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S37/T3": {
+   "grade": null,
+   "paths": [
+    "S37/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S38/D2": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S38/D3": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S38/D5": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/D5",
+    "S38/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S38/D6": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/D6",
+    "S38/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S38/P4": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S38/T1": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S38/T2": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S38/T3": {
+   "grade": null,
+   "paths": [
+    "S38/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S39/D2": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S39/D3": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S39/D5": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/D5",
+    "S39/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S39/D6": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/D6",
+    "S39/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S39/P4": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S39/T1": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S39/T2": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S39/T3": {
+   "grade": null,
+   "paths": [
+    "S39/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S40/D2": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S40/D3": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S40/D5": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/D5",
+    "S40/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S40/D6": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/D6",
+    "S40/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S40/P4": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S40/T1": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S40/T2": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S40/T3": {
+   "grade": null,
+   "paths": [
+    "S40/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S41/D2": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S41/D3": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S41/D5": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/D5",
+    "S41/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S41/D6": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/D6",
+    "S41/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S41/P4": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S41/T1": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S41/T2": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S41/T3": {
+   "grade": null,
+   "paths": [
+    "S41/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S42/D2": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S42/D3": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S42/D5": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/D5",
+    "S42/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S42/D6": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/D6",
+    "S42/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S42/P4": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S42/T1": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S42/T2": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/T2",
+    "S42/tx/primary"
+   ],
+   "reason": "时窗外",
+   "state": "U",
+   "witnesses": []
+  },
+  "S42/T3": {
+   "grade": null,
+   "paths": [
+    "S42/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S43/D2": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S43/D3": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S43/D5": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/D5",
+    "S43/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S43/D6": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/D6",
+    "S43/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S43/P4": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S43/T1": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S43/T2": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S43/T3": {
+   "grade": null,
+   "paths": [
+    "S43/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S44/D2": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S44/D3": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S44/D5": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/D5",
+    "S44/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S44/D6": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/D6",
+    "S44/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S44/P4": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S44/T1": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S44/T2": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S44/T3": {
+   "grade": null,
+   "paths": [
+    "S44/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S45/D2": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S45/D3": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S45/D5": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/D5",
+    "S45/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S45/D6": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/D6",
+    "S45/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S45/P4": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S45/T1": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S45/T2": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S45/T3": {
+   "grade": null,
+   "paths": [
+    "S45/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S46/D2": {
+   "grade": 1,
+   "paths": [
+    "S46/included",
+    "S0/D2",
+    "S46/observational"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S46/observational"
+   ]
+  },
+  "S46/D3": {
+   "grade": null,
+   "paths": [
+    "S46/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S46/D5": {
+   "grade": null,
+   "paths": [
+    "S46/included",
+    "S0/D5",
+    "S46/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S46/D6": {
+   "grade": null,
+   "paths": [
+    "S46/included",
+    "S0/D6",
+    "S46/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S46/P4": {
+   "grade": null,
+   "paths": [
+    "S46/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S46/T1": {
+   "grade": null,
+   "paths": [
+    "S46/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S46/T2": {
+   "grade": 1,
+   "paths": [
+    "S46/included",
+    "S0/T2",
+    "S46/tx/primary"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S46/tx/primary"
+   ]
+  },
+  "S46/T3": {
+   "grade": null,
+   "paths": [
+    "S46/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S47/D2": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S47/D3": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S47/D5": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/D5",
+    "S47/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S47/D6": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/D6",
+    "S47/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S47/P4": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S47/T1": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S47/T2": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S47/T3": {
+   "grade": null,
+   "paths": [
+    "S47/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S48/D2": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S48/D3": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S48/D5": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/D5",
+    "S48/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S48/D6": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/D6",
+    "S48/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S48/P4": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S48/T1": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S48/T2": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S48/T3": {
+   "grade": null,
+   "paths": [
+    "S48/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S49/D2": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S49/D3": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S49/D5": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/D5",
+    "S49/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S49/D6": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/D6",
+    "S49/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S49/P4": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S49/T1": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S49/T2": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S49/T3": {
+   "grade": null,
+   "paths": [
+    "S49/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S50/D2": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S50/D3": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S50/D5": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/D5",
+    "S50/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S50/D6": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/D6",
+    "S50/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S50/P4": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S50/T1": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S50/T2": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S50/T3": {
+   "grade": null,
+   "paths": [
+    "S50/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S51/D2": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S51/D3": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S51/D5": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/D5",
+    "S51/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S51/D6": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/D6",
+    "S51/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S51/P4": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S51/T1": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S51/T2": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S51/T3": {
+   "grade": null,
+   "paths": [
+    "S51/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S52/D2": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S52/D3": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S52/D5": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/D5",
+    "S52/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S52/D6": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/D6",
+    "S52/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S52/P4": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S52/T1": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S52/T2": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S52/T3": {
+   "grade": null,
+   "paths": [
+    "S52/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S53/D2": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S53/D3": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S53/D5": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/D5",
+    "S53/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S53/D6": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/D6",
+    "S53/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S53/P4": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S53/T1": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S53/T2": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S53/T3": {
+   "grade": null,
+   "paths": [
+    "S53/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S54/D2": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S54/D3": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S54/D5": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/D5",
+    "S54/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S54/D6": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/D6",
+    "S54/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S54/P4": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S54/T1": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S54/T2": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S54/T3": {
+   "grade": null,
+   "paths": [
+    "S54/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S55/D2": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S55/D3": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S55/D5": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/D5",
+    "S55/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S55/D6": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/D6",
+    "S55/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S55/P4": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S55/T1": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S55/T2": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S55/T3": {
+   "grade": null,
+   "paths": [
+    "S55/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S56/D2": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S56/D3": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S56/D5": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/D5",
+    "S56/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S56/D6": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/D6",
+    "S56/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S56/P4": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S56/T1": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S56/T2": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S56/T3": {
+   "grade": null,
+   "paths": [
+    "S56/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S57/D2": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S57/D3": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S57/D5": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/D5",
+    "S57/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S57/D6": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/D6",
+    "S57/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S57/P4": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S57/T1": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S57/T2": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S57/T3": {
+   "grade": null,
+   "paths": [
+    "S57/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S58/D2": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S58/D3": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S58/D5": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/D5",
+    "S58/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S58/D6": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/D6",
+    "S58/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S58/P4": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S58/T1": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S58/T2": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S58/T3": {
+   "grade": null,
+   "paths": [
+    "S58/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S59/D2": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S59/D3": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S59/D5": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/D5",
+    "S59/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S59/D6": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/D6",
+    "S59/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S59/P4": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S59/T1": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S59/T2": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S59/T3": {
+   "grade": null,
+   "paths": [
+    "S59/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S60/D2": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S60/D3": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S60/D5": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/D5",
+    "S60/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S60/D6": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/D6",
+    "S60/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S60/P4": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S60/T1": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S60/T2": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S60/T3": {
+   "grade": null,
+   "paths": [
+    "S60/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S61/D2": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S61/D3": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S61/D5": {
+   "grade": 2,
+   "paths": [
+    "S61/included",
+    "S0/D5",
+    "S61/type"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S61/type"
+   ]
+  },
+  "S61/D6": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/D6",
+    "S61/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S61/P4": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S61/T1": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S61/T2": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S61/T3": {
+   "grade": null,
+   "paths": [
+    "S61/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S62/D2": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S62/D3": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S62/D5": {
+   "grade": 2,
+   "paths": [
+    "S62/included",
+    "S0/D5",
+    "S62/type"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S62/type"
+   ]
+  },
+  "S62/D6": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/D6",
+    "S62/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S62/P4": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S62/T1": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S62/T2": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S62/T3": {
+   "grade": null,
+   "paths": [
+    "S62/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S63/D2": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S63/D3": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S63/D5": {
+   "grade": 2,
+   "paths": [
+    "S63/included",
+    "S0/D5",
+    "S63/type"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S63/type"
+   ]
+  },
+  "S63/D6": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/D6",
+    "S63/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S63/P4": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S63/T1": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S63/T2": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S63/T3": {
+   "grade": null,
+   "paths": [
+    "S63/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S64/D2": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S64/D3": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S64/D5": {
+   "grade": 2,
+   "paths": [
+    "S64/included",
+    "S0/D5",
+    "S64/type"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S64/type"
+   ]
+  },
+  "S64/D6": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/D6",
+    "S64/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S64/P4": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S64/T1": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S64/T2": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S64/T3": {
+   "grade": null,
+   "paths": [
+    "S64/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S65/D2": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S65/D3": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S65/D5": {
+   "grade": 2,
+   "paths": [
+    "S65/included",
+    "S0/D5",
+    "S65/type"
+   ],
+   "reason": "有据判定",
+   "state": "T",
+   "witnesses": [
+    "S65/type"
+   ]
+  },
+  "S65/D6": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/D6",
+    "S65/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S65/P4": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S65/T1": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S65/T2": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S65/T3": {
+   "grade": null,
+   "paths": [
+    "S65/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S8/D2": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/D2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S8/D3": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/D3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S8/D5": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/D5",
+    "S8/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S8/D6": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/D6",
+    "S8/type"
+   ],
+   "reason": "有据判定",
+   "state": "F",
+   "witnesses": []
+  },
+  "S8/P4": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/P4"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S8/T1": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/T1"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S8/T2": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/T2"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  },
+  "S8/T3": {
+   "grade": null,
+   "paths": [
+    "S8/included",
+    "S0/T3"
+   ],
+   "reason": "缺少可裁定依据",
+   "state": "U",
+   "witnesses": []
+  }
+ }
+}

@@ -1,0 +1,3669 @@
+{
+ "alltime": {
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 1,
+   "link": 22,
+   "rule": "alltime/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 26275735 Methods 术前放化疗对照化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "alltime/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 1,
+   "link": 24,
+   "rule": "alltime/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 1,
+   "link": 31,
+   "rule": "alltime/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "alltime/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 1,
+   "link": 35,
+   "rule": "alltime/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "alltime/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 1,
+   "link": 36,
+   "rule": "alltime/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S42/T2": {
+   "conclusion": "S42/T2",
+   "grade": 1,
+   "link": 42,
+   "rule": "alltime/T2",
+   "trace": [
+    [
+     "S42/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.42"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S42/tx",
+     [
+      "C",
+      "post",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.42 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29217088 Methods 手术后辅助厄洛替尼"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "alltime/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/T2": {
+   "conclusion": "S46/T2",
+   "grade": 1,
+   "link": 46,
+   "rule": "alltime/T2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S46/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "arm": {
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "arm/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "arm/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "arm/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "arm/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "endo": {
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 1,
+   "link": 22,
+   "rule": "endo/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 26275735 Methods 术前放化疗对照化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "endo/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 1,
+   "link": 24,
+   "rule": "endo/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 1,
+   "link": 31,
+   "rule": "endo/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S33/T2": {
+   "conclusion": "S33/T2",
+   "grade": 1,
+   "link": 33,
+   "rule": "endo/T2",
+   "trace": [
+    [
+     "S33/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.33"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S33/tx",
+     [
+      "A",
+      "pre",
+      "endo"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 27566586 摘要 Endostar 联合化疗，类别另判"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "endo/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 1,
+   "link": 35,
+   "rule": "endo/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "endo/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 1,
+   "link": 36,
+   "rule": "endo/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "endo/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/T2": {
+   "conclusion": "S46/T2",
+   "grade": 1,
+   "link": 46,
+   "rule": "endo/T2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S46/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "random": {
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 1,
+   "link": 22,
+   "rule": "random/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 26275735 Methods 术前放化疗对照化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "random/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 1,
+   "link": 24,
+   "rule": "random/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 1,
+   "link": 31,
+   "rule": "random/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "random/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 1,
+   "link": 35,
+   "rule": "random/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "random/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 1,
+   "link": 36,
+   "rule": "random/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "random/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/T2": {
+   "conclusion": "S46/T2",
+   "grade": 1,
+   "link": 46,
+   "rule": "random/T2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S46/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "record": {
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 1,
+   "link": 22,
+   "rule": "record/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 26275735 Methods 术前放化疗对照化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "record/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 1,
+   "link": 24,
+   "rule": "record/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 1,
+   "link": 31,
+   "rule": "record/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "record/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 1,
+   "link": 35,
+   "rule": "record/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "record/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 1,
+   "link": 36,
+   "rule": "record/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "record/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/T2": {
+   "conclusion": "S46/T2",
+   "grade": 1,
+   "link": 46,
+   "rule": "record/T2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S46/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "strict": {
+  "S11/D5": {
+   "conclusion": "S11/D5",
+   "grade": 2,
+   "link": 11,
+   "rule": "strict/D5",
+   "trace": [
+    [
+     "S11/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.11"
+      ]
+     ]
+    ],
+    [
+     "S0/D5",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection abstracts + 2023 meetings"
+      ]
+     ]
+    ],
+    [
+     "S11/type",
+     "会议",
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.11"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 1,
+   "link": 22,
+   "rule": "strict/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 26275735 Methods 术前放化疗对照化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "strict/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 1,
+   "link": 24,
+   "rule": "strict/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 1,
+   "link": 31,
+   "rule": "strict/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "strict/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 1,
+   "link": 35,
+   "rule": "strict/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "strict/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 1,
+   "link": 36,
+   "rule": "strict/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "strict/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/T2": {
+   "conclusion": "S46/T2",
+   "grade": 1,
+   "link": 46,
+   "rule": "strict/T2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S46/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S61/D5": {
+   "conclusion": "S61/D5",
+   "grade": 2,
+   "link": 61,
+   "rule": "strict/D5",
+   "trace": [
+    [
+     "S61/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.61"
+      ]
+     ]
+    ],
+    [
+     "S0/D5",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection abstracts + 2023 meetings"
+      ]
+     ]
+    ],
+    [
+     "S61/type",
+     "会议",
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.61"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S62/D5": {
+   "conclusion": "S62/D5",
+   "grade": 2,
+   "link": 62,
+   "rule": "strict/D5",
+   "trace": [
+    [
+     "S62/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.62"
+      ]
+     ]
+    ],
+    [
+     "S0/D5",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection abstracts + 2023 meetings"
+      ]
+     ]
+    ],
+    [
+     "S62/type",
+     "会议",
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.62"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S63/D5": {
+   "conclusion": "S63/D5",
+   "grade": 2,
+   "link": 63,
+   "rule": "strict/D5",
+   "trace": [
+    [
+     "S63/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.63"
+      ]
+     ]
+    ],
+    [
+     "S0/D5",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection abstracts + 2023 meetings"
+      ]
+     ]
+    ],
+    [
+     "S63/type",
+     "会议",
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.63"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S64/D5": {
+   "conclusion": "S64/D5",
+   "grade": 2,
+   "link": 64,
+   "rule": "strict/D5",
+   "trace": [
+    [
+     "S64/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.64"
+      ]
+     ]
+    ],
+    [
+     "S0/D5",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection abstracts + 2023 meetings"
+      ]
+     ]
+    ],
+    [
+     "S64/type",
+     "会议",
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.64"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S65/D5": {
+   "conclusion": "S65/D5",
+   "grade": 2,
+   "link": 65,
+   "rule": "strict/D5",
+   "trace": [
+    [
+     "S65/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.65"
+      ]
+     ]
+    ],
+    [
+     "S0/D5",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection abstracts + 2023 meetings"
+      ]
+     ]
+    ],
+    [
+     "S65/type",
+     "会议",
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.65"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "swap": {
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 1,
+   "link": 22,
+   "rule": "swap/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 26275735 Methods 术前放化疗对照化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/P4": {
+   "conclusion": "S24/P4",
+   "grade": 1,
+   "link": 24,
+   "rule": "swap/P4",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S24/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 1,
+   "link": 24,
+   "rule": "swap/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 29502374 Methods 突变86例，厄洛替尼组43例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 1,
+   "link": 31,
+   "rule": "swap/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31885349 Method 突变15例厄洛替尼，野生型16例化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S33/T2": {
+   "conclusion": "S33/T2",
+   "grade": 1,
+   "link": 33,
+   "rule": "swap/T2",
+   "trace": [
+    [
+     "S33/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.33"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S33/tx",
+     [
+      "A",
+      "pre",
+      "endo"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 27566586 摘要 Endostar 联合化疗，类别另判"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/P4": {
+   "conclusion": "S35/P4",
+   "grade": 1,
+   "link": 35,
+   "rule": "swap/P4",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S35/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 1,
+   "link": 35,
+   "rule": "swap/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 31194613 入组条件与随机分配，厄洛替尼对化疗"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/P4": {
+   "conclusion": "S36/P4",
+   "grade": 1,
+   "link": 36,
+   "rule": "swap/P4",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/P4",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection EGFR only 节选"
+      ]
+     ]
+    ],
+    [
+     "S36/population",
+     "only",
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，候选总体，仅作线索"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 1,
+   "link": 36,
+   "rule": "swap/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36823150 更新报告入组与治疗，沿用母试验"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 1,
+   "link": 46,
+   "rule": "swap/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ],
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/T2": {
+   "conclusion": "S46/T2",
+   "grade": 1,
+   "link": 46,
+   "rule": "swap/T2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S46/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       1,
+       "PMID 36059450 Background/Methods 观察性，术前靶向9例，化疗16例"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "title": {
+  "S22/T1": {
+   "conclusion": "S22/T1",
+   "grade": 0,
+   "link": 22,
+   "rule": "title/T1",
+   "trace": [
+    [
+     "S22/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.22"
+      ]
+     ]
+    ],
+    [
+     "S0/T1",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection radiotherapy"
+      ]
+     ]
+    ],
+    [
+     "S22/tx",
+     [
+      "A",
+      "pre",
+      "CRT"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.22 title，按手册映射"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S24/T2": {
+   "conclusion": "S24/T2",
+   "grade": 0,
+   "link": 24,
+   "rule": "title/T2",
+   "trace": [
+    [
+     "S24/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.24"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S24/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.24 title，按手册映射"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S31/T2": {
+   "conclusion": "S31/T2",
+   "grade": 0,
+   "link": 31,
+   "rule": "title/T2",
+   "trace": [
+    [
+     "S31/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.31"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S31/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.31 title，按手册映射"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S35/T2": {
+   "conclusion": "S35/T2",
+   "grade": 0,
+   "link": 35,
+   "rule": "title/T2",
+   "trace": [
+    [
+     "S35/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.35"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S35/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.35 title，按手册映射"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S36/T2": {
+   "conclusion": "S36/T2",
+   "grade": 0,
+   "link": 36,
+   "rule": "title/T2",
+   "trace": [
+    [
+     "S36/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.36"
+      ]
+     ]
+    ],
+    [
+     "S0/T2",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin 38512301 Selection molecular targeted"
+      ]
+     ]
+    ],
+    [
+     "S36/tx",
+     [
+      "A",
+      "pre",
+      "target"
+     ],
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.36 title，按手册映射"
+      ]
+     ]
+    ]
+   ]
+  },
+  "S46/D2": {
+   "conclusion": "S46/D2",
+   "grade": 0,
+   "link": 46,
+   "rule": "title/D2",
+   "trace": [
+    [
+     "S46/included",
+     true,
+     "0.4",
+     [
+      [
+       2,
+       "Sorin Results ¶2–5 ref.46"
+      ]
+     ]
+    ],
+    [
+     "S0/D2",
+     true,
+     "0.4",
+     [
+      [
+       1,
+       "Sorin 38512301 结构摘要 Study Selection"
+      ]
+     ]
+    ],
+    [
+     "S46/observational",
+     true,
+     "0.4",
+     [
+      [
+       0,
+       "CSV ref.46 title，按手册映射"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,780 @@
+[
+ {
+  "changes": {},
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": [
+     "S46/tx/primary"
+    ]
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/sintilimab"
+    ]
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/pembrolizumab",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": [
+     "S46/tx/primary"
+    ]
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/sintilimab"
+    ]
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {},
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": [
+     "S46/tx/primary"
+    ]
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/pembrolizumab"
+    ]
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/sintilimab",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": [
+     "S46/tx/primary"
+    ]
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/pembrolizumab"
+    ]
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S46/T3": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": [
+     "S46/tx/primary"
+    ]
+   },
+   "S46/T3": {
+    "grade": null,
+    "witnesses": []
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/pembrolizumab S46/tx/sintilimab",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": [
+     "S46/tx/primary"
+    ]
+   },
+   "S46/T3": {
+    "grade": null,
+    "witnesses": []
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S46/T2": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/pembrolizumab",
+     "S46/tx/sintilimab"
+    ]
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/primary",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/pembrolizumab",
+     "S46/tx/sintilimab"
+    ]
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S46/T2": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/sintilimab"
+    ]
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/primary S46/tx/pembrolizumab",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/sintilimab"
+    ]
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S46/T2": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/pembrolizumab"
+    ]
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/primary S46/tx/sintilimab",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": 2,
+    "witnesses": [
+     "S46/tx/pembrolizumab"
+    ]
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S46/T2": "U",
+   "S46/T3": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": null,
+    "witnesses": []
+   }
+  },
+  "mode": "any",
+  "name": "撤去 S46/tx/primary S46/tx/pembrolizumab S46/tx/sintilimab",
+  "observed": {
+   "S46/D2": {
+    "state": "T"
+   },
+   "S46/P4": {
+    "state": "F"
+   },
+   "S46/T2": {
+    "witnesses": []
+   },
+   "S46/T3": {
+    "grade": null,
+    "witnesses": []
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S35/P4": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S35/P4": {
+    "reason": "题名不足以证明总体",
+    "state": "U"
+   },
+   "S35/T2": {
+    "grade": 0,
+    "state": "T"
+   }
+  },
+  "mode": "record",
+  "name": "S35仅撤人群与治疗的摘要支持",
+  "observed": {
+   "S35/P4": {
+    "reason": "题名不足以证明总体",
+    "state": "U"
+   },
+   "S35/T2": {
+    "grade": 0,
+    "state": "T"
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S31/P4": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S31/P4": {
+    "state": "U"
+   },
+   "S31/T2": {
+    "state": "T"
+   }
+  },
+  "mode": "record",
+  "name": "S31撤混合反证",
+  "observed": {
+   "S31/P4": {
+    "state": "U"
+   },
+   "S31/T2": {
+    "state": "T"
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S22/T1": "U",
+   "S22/T2": "U",
+   "S22/T3": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S22/T1": {
+    "reason": "有据异臂",
+    "state": "U"
+   }
+  },
+  "mode": "arm22",
+  "name": "S22撤单纯化疗依据",
+  "observed": {
+   "S22/T1": {
+    "reason": "有据异臂",
+    "state": "U"
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S46/P4": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S46/P4": {
+    "state": "U"
+   },
+   "S46/T3": {
+    "state": "T"
+   }
+  },
+  "mode": "any",
+  "name": "S46撤表1",
+  "observed": {
+   "S46/P4": {
+    "state": "U"
+   },
+   "S46/T3": {
+    "state": "T"
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {},
+  "coordinates": 384,
+  "expected": {
+   "S31/T2": {
+    "reason": "代号不同，未核对照"
+   }
+  },
+  "mode": "arm",
+  "name": "S31撤对照定位",
+  "observed": {
+   "S31/T2": {
+    "reason": "代号不同，未核对照"
+   }
+  },
+  "section": "原资料撤证"
+ },
+ {
+  "changes": {
+   "S31/D3": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S31/D3": {
+    "state": "U"
+   }
+  },
+  "mode": "title",
+  "name": "仅摘要D3 title",
+  "observed": {
+   "S31/D3": {
+    "state": "U"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S31/D3": "T"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S31/D3": {
+    "state": "T"
+   }
+  },
+  "mode": "record",
+  "name": "仅摘要D3 record",
+  "observed": {
+   "S31/D3": {
+    "state": "T"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T1": "T"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T1": {
+    "state": "T"
+   }
+  },
+  "mode": "arm",
+  "name": "arm pre RT arm",
+  "observed": {
+   "S26/T1": {
+    "state": "T"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T2": "T"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T2": {
+    "state": "T"
+   }
+  },
+  "mode": "arm",
+  "name": "arm pre target arm",
+  "observed": {
+   "S26/T2": {
+    "state": "T"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T2": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T2": {
+    "state": "U"
+   }
+  },
+  "mode": "arm",
+  "name": "arm post target arm",
+  "observed": {
+   "S26/T2": {
+    "state": "U"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T2": "T"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T2": {
+    "state": "T"
+   }
+  },
+  "mode": "alltime",
+  "name": "alltime post target arm",
+  "observed": {
+   "S26/T2": {
+    "state": "T"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T3": "U"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T3": {
+    "state": "U"
+   }
+  },
+  "mode": "pure_arm",
+  "name": "pure_arm pre mono patient",
+  "observed": {
+   "S26/T3": {
+    "state": "U"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T3": "T"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T3": {
+    "state": "T"
+   }
+  },
+  "mode": "pure_arm",
+  "name": "pure_arm pre mono arm",
+  "observed": {
+   "S26/T3": {
+    "state": "T"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/T3": "T"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/T3": {
+    "state": "T"
+   }
+  },
+  "mode": "any_arm",
+  "name": "any_arm pre mono patient",
+  "observed": {
+   "S26/T3": {
+    "state": "T"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {
+   "S26/D3": "NA"
+  },
+  "coordinates": 384,
+  "expected": {
+   "S26/D3": {
+    "state": "NA"
+   }
+  },
+  "mode": "record",
+  "name": "明确不适用",
+  "observed": {
+   "S26/D3": {
+    "state": "NA"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {},
+  "coordinates": 384,
+  "expected": {
+   "S31/P4": {
+    "state": "F"
+   }
+  },
+  "mode": "record",
+  "name": "混合总体单突变臂",
+  "observed": {
+   "S31/P4": {
+    "state": "F"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "changes": {},
+  "coordinates": 384,
+  "expected": {
+   "S31/P4": {
+    "state": "F"
+   }
+  },
+  "mode": "record",
+  "name": "无关事实",
+  "observed": {
+   "S31/P4": {
+    "state": "F"
+   }
+  },
+  "section": "合成"
+ },
+ {
+  "expected": true,
+  "name": "事实和来源逆序",
+  "observed": true,
+  "section": "不变性"
+ },
+ {
+  "expected": true,
+  "name": "改输入不污染已生成结果",
+  "observed": true,
+  "section": "不变性"
+ },
+ {
+  "expected": "拒绝",
+  "name": "来源变更配旧轨迹",
+  "observed": "拒绝",
+  "reason": "冻结裁定、版本、来源、类型或映射变化",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "共享错误来源重算",
+  "observed": "拒绝",
+  "reason": "冻结裁定、版本、来源、类型或映射变化",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "S31/population version 0.4",
+  "observed": "拒绝",
+  "reason": "非活动版本 S31/population",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "旧版本沿用原输出",
+  "observed": "拒绝",
+  "reason": "冻结裁定、版本、来源、类型或映射变化",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "S8/included value 1",
+  "observed": "拒绝",
+  "reason": "必须为布尔值 S8/included",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "S35/population sources [[True, '伪层级']]",
+  "observed": "拒绝",
+  "reason": "S35/population",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "S35/population sources [[1, '']]",
+  "observed": "拒绝",
+  "reason": "S35/population",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "等计数错位",
+  "observed": "拒绝",
+  "reason": "record 坐标真值",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "漏前提",
+  "observed": "拒绝",
+  "reason": "record S35/P4 前提或状态说明",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "跨报告",
+  "observed": "拒绝",
+  "reason": "record S35/P4 前提或状态说明",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "改变等级类型",
+  "observed": "拒绝",
+  "reason": "record S35/P4 前提或状态说明",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "缺反证",
+  "observed": "拒绝",
+  "reason": "record S31/P4 前提或状态说明",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "删除坐标",
+  "observed": "拒绝",
+  "reason": "record 坐标真值",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "改NA",
+  "observed": "拒绝",
+  "reason": "record 坐标真值",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "误改有效来源",
+  "observed": "拒绝",
+  "reason": "record 活动证据",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "错误臂",
+  "observed": "拒绝",
+  "reason": "record 活动证据",
+  "section": "故障"
+ },
+ {
+  "expected": "拒绝",
+  "name": "虚增阳性",
+  "observed": "拒绝",
+  "reason": "record 坐标真值",
+  "section": "故障"
+ }
+]

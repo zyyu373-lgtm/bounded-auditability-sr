@@ -1,0 +1,145 @@
+{
+ "alltime": {
+  "added": [
+   "S42/T2"
+  ],
+  "base": "record",
+  "lost": [],
+  "paired": {
+   "F→F": 91,
+   "T→T": 10,
+   "U→T": 1,
+   "U→U": 282
+  }
+ },
+ "arm": {
+  "added": [],
+  "base": "record",
+  "lost": [
+   "S22/T1",
+   "S24/T2",
+   "S31/T2",
+   "S35/T2",
+   "S36/T2",
+   "S46/T2"
+  ],
+  "paired": {
+   "F→F": 91,
+   "T→T": 4,
+   "T→U": 6,
+   "U→U": 283
+  }
+ },
+ "endo": {
+  "added": [
+   "S33/T2"
+  ],
+  "base": "record",
+  "lost": [],
+  "paired": {
+   "F→F": 91,
+   "T→T": 10,
+   "U→T": 1,
+   "U→U": 282
+  }
+ },
+ "oldarm": {
+  "added": [],
+  "base": "old",
+  "lost": [
+   "S22/T1",
+   "S24/T2",
+   "S33/T2",
+   "S35/T2",
+   "S36/T2"
+  ],
+  "paired": {
+   "F→F": 99,
+   "T→F": 5,
+   "T→T": 6,
+   "U→F": 13,
+   "U→U": 261
+  }
+ },
+ "random": {
+  "added": [],
+  "base": "record",
+  "lost": [],
+  "paired": {
+   "F→F": 91,
+   "T→T": 10,
+   "U→F": 14,
+   "U→U": 269
+  }
+ },
+ "record": {
+  "added": [
+   "S46/T2"
+  ],
+  "base": "old",
+  "lost": [
+   "S33/T2",
+   "S42/T2"
+  ],
+  "paired": {
+   "F→F": 91,
+   "F→U": 8,
+   "T→T": 9,
+   "T→U": 2,
+   "U→T": 1,
+   "U→U": 273
+  }
+ },
+ "strict": {
+  "added": [
+   "S11/D5",
+   "S61/D5",
+   "S62/D5",
+   "S63/D5",
+   "S64/D5",
+   "S65/D5"
+  ],
+  "base": "record",
+  "lost": [],
+  "paired": {
+   "F→F": 91,
+   "T→T": 10,
+   "U→T": 6,
+   "U→U": 277
+  }
+ },
+ "swap": {
+  "added": [
+   "S46/T2"
+  ],
+  "base": "old",
+  "lost": [
+   "S42/T2"
+  ],
+  "paired": {
+   "F→F": 91,
+   "F→U": 8,
+   "T→T": 10,
+   "T→U": 1,
+   "U→T": 1,
+   "U→U": 273
+  }
+ },
+ "title": {
+  "added": [],
+  "base": "record",
+  "lost": [
+   "S24/P4",
+   "S35/P4",
+   "S36/P4",
+   "S46/T2"
+  ],
+  "paired": {
+   "F→F": 90,
+   "F→U": 1,
+   "T→T": 6,
+   "T→U": 4,
+   "U→U": 283
+  }
+ }
+}

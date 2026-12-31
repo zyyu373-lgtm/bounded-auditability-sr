@@ -1,0 +1,2529 @@
+{
+ "Chen": [
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述与Meta分析",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：低负荷BFR抗阻20–40%1RM",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "正文定位>60岁健康成人；个体<60未排除",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "正文定位>60岁健康成人",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "均龄62.74–76.35，与≥60相容；个体未排除",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅均龄，个体<60不能排除，不能判完全直接",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "仅均龄，混合年龄及可分离性未报告",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断：已发表SR/MA，非方案/摘要",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述与Meta分析",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "健康>60岁成人；非运动员或混合成人",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "LL-BFR抗阻训练，20–40%1RM",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "高负荷RT或低负荷无BFR",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表 1 结局仅肌力、肥大与袖带压力；安全性不是主要结局",
+   "status": "F",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "结局含肌力与肌肉肥大",
+   "status": "T",
+   "unit": "Fabero-Garrido 2022"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述与Meta分析",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：BFR抗阻20–45%1RM或BFR步行",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "正文定位>60岁成人；个体<60未排除",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "正文定位>60岁成人",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "均龄62–71，与≥60相容；个体未排除",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅均龄，个体<60不能排除，不能判完全直接",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "仅均龄，混合年龄及可分离性未报告",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断：已发表SR/MA，非方案/摘要",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述与Meta分析",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "成人>60岁；非运动员或混合成人",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "LL-BFR抗阻或BFR步行",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "低负荷无BFR或被动对照",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "结局含血栓/凝血生物标志物",
+   "status": "T",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "结局仅生物标志物，无肌力/肥大/功能",
+   "status": "F",
+   "unit": "Fabero-Garrido 2024"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：BFR抗阻或步行",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表5：参与者60–86岁",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表5：60–86岁，generally direct",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄60–86岁，下限≥60",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄范围60–86，下限≥60",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄60–86，非混合年龄",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断：已发表系统综述，非方案/摘要",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "60–86岁老年人群",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "LL抗阻或步行合并BFR",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "无训练/LL/HL/平衡/HL-BFR；平衡按常规康复",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "未列安全性结局；AE方法不足",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "跌倒/体能/下肢力量/平衡",
+   "status": "T",
+   "unit": "Gronlund 2020"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述与Meta分析",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：BFR步行/双任务步行/LL抗阻",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断目标老年人群；实际两研究含<60",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断目标老年人群；两研究含<60",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "两研究含<60岁者",
+   "status": "F",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "明确两研究含<60岁者",
+   "status": "F",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "两研究含<60，能否分离未报告",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断：已发表SR/MA，非方案/摘要",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述与Meta分析",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述以老年人为目标；两项原始研究含 <60 岁者属年龄间接性，已在 U5/U6 判 F",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "BFR步行/双任务步行/LL抗阻",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "步行/HL/平衡/日常活动；平衡按常规康复",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "AE判定未系统报告",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "TUG/6MWT/SPPB/步速等移动能力",
+   "status": "T",
+   "unit": "Hsieh 2024"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR+MA；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：BFR结合训练，多为抗阻；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表5均龄63.1–75.6；支持/敏感性；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表5 generally direct；支持/敏感性；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "均龄63.1–75.6，与≥60相容；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅均龄，个体<60未排除",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "仅均龄，混合年龄及可分离性未报告",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR+MA；支持/敏感性；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "generally direct；非运动员/混合成人；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "BFR结合训练，多为抗阻，一项步行；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "HIRT/LIRT/无训练/动态平衡；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "5项报告无问题；AE监测质量不清",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "肌力与体能；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Labata-Lezaun 2022"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR+MA；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：BFR抗阻或跑台/循环步行；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表5：参与者60–84岁；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "60–84岁老年人群；支持/敏感性；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄60–84岁，下限≥60；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄60–84，下限≥60；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄60–84，非混合年龄；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR+MA；支持/敏感性；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "60–84岁老年人群；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "BFR抗阻或BFR跑台/循环步行；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "含上肢/拉伸对照，是否属规定类别不明",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "无因不适/伤害失访；被动监测",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "力量/肌肉量/躯体功能；层级：支持/敏感性",
+   "status": "T",
+   "unit": "Maciel Batista 2020"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR+MA；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：低强度BFR抗阻20–50%1RM；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "准入>65岁；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "准入>65岁；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "一试验59–71岁",
+   "status": "F",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "一试验59–71，与>65门槛不一致",
+   "status": "F",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "作者归为年龄边界敏感性证据；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR+MA；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述定位非活动老年人；一项试验 59–71 岁属年龄边界问题，已在 U5/U6 判 F，U7 记分级",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "低强度BFR抗阻20–50%1RM；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "传统动态/高强度抗阻；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "临床AE方法不足以推断",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "肌力与肌肉量；层级：年龄边界敏感性",
+   "status": "T",
+   "unit": "Rodrigo-Mallorca 2021"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：BFR有氧/步行6周",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "两研究60–80与60–78岁",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "两研究年龄范围60+；核心有氧叙述",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "60–80与60–78岁，下限≥60",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "年龄范围下限≥60",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "60–80/60–78，非混合年龄",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断：已发表系统综述，非方案/摘要",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "60–80/60–78岁老年人群",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "BFR有氧/步行",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "有氧无BFR或无训练",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "无汇总或系统临床安全评估",
+   "status": "F",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "心肺适能与功能能力",
+   "status": "T",
+   "unit": "Silva 2024"
+  },
+  {
+   "criterion": "U1 纳入对象为系统综述、Meta 分析或网络 Meta 分析",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：SR（叙述性合成）；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U2 评价 BFR（血流限制）运动训练",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：术前BFR训练/预康复；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U3 目标人群为 60 岁及以上成人",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述均龄 67.0 岁，目标为老年 TKA 人群；一项试验门槛 ≥50 岁留在 U5/U6",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U4 综述明确以老年人为目标人群",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "TKA康复人群，未明确以老年人为目标",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U5 综述报告的原始研究年龄信息与 ≥60 岁人群相容",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "一试验门槛≥50岁",
+   "status": "F",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U6 仅平均年龄 ≥60 不足以判定完全直接；已知 <60、门槛 <60 或年龄报告不一致记为 indirectness",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "一试验门槛≥50岁",
+   "status": "F",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U7 混合年龄且无法分离老年人数据者，仅归为支持/敏感性证据或单独临床亚组",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "作者归为临床亚组；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U8 排除研究方案与会议摘要",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U9 排除叙述性综述、范围综述与非 BFR 特异性伞状综述",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "表1：系统综述（叙述性合成）；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U10 排除运动员或超出老年人边界的混合成人人群",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "TKA 术前康复临床亚组，不是混合成人人群；≥50 岁问题留在 U5/U6",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U11 干预属规定的 BFR 运动类别",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "术前BFR训练（骑行/抗阻）；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U12 对照属规定的类别（无 BFR 低负荷、高负荷、常规康复、常规照护、替代 BFR）",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "常规照护/假BFR/低负荷无BFR；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U13 主要结局为安全性与耐受性",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "结局含不良事件/安全性；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  },
+  {
+   "criterion": "U14 次要结局为肌力、肌肉肥大、躯体功能、步态、活动能力、跌倒相关结局与心肺适能",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "肌力与功能表现；层级：单独临床亚组",
+   "status": "T",
+   "unit": "Tiss 2025"
+  }
+ ],
+ "Fu": [
+  {
+   "criterion": "T1",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：平均年龄54.4岁，门诊成人队列",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：Q5:Q1五分位分类；PAD 74例",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "Q5:Q1比较，最低五分位为参照",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T4",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：ICD-10编码；正文称基线无PAD",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计：前瞻性队列（PC）",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T6",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断：英文同行评审全文人体研究",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T7",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1平均54.4岁，门诊成人队列",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T8",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1报告传统TyG切点8.8（Q5:Q1）",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T9",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1列年龄、性别、BMI等调整变量",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T10",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计为前瞻队列，非横断面/病例对照",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T11",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述 Methods 排除标准(5)已报告重复发表/重叠队列的处理规则（仅保留样本量最大者），但表 1 与结果未逐研究报告本研究的队列重叠核查结果",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T12",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "结果纳入剂量反应（4研究17类）；本研究报告五分位",
+   "status": "T",
+   "unit": "Sánchez-Íñigo 2016"
+  },
+  {
+   "criterion": "T1",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：平均年龄54.3岁，社区中年队列",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：Q4:Q1四分位分类；PAD 1300例",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "Q4:Q1比较，最低四分位为参照",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T4",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：住院/操作编码或ABI<0.90；基线无PAD",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计：前瞻性队列（PC）",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T6",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断：英文同行评审全文人体研究",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T7",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1平均54.3岁，社区中年队列",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T8",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1报告传统TyG切点9.1（Q4:Q1）",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T9",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1列年龄、种族、BMI等调整变量",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T10",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计为前瞻队列，非横断面/病例对照",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T11",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述 Methods 排除标准(5)已报告重复发表/重叠队列的处理规则（仅保留样本量最大者），但表 1 与结果未逐研究报告本研究的队列重叠核查结果",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T12",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "结果纳入剂量反应（4研究17类）；本研究报告四分位",
+   "status": "T",
+   "unit": "Gao 2021"
+  },
+  {
+   "criterion": "T1",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：平均年龄67.0岁，T2D成人队列",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：按中位数二分类；PAD 53例",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T3",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "中位数二分类，高组对低组（纳入推断）",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T4",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：临床评估+多普勒；基线无PAD",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计：回顾性队列（RC）",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T6",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断：英文同行评审全文人体研究",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T7",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1平均67.0岁，T2D成人队列",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T8",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1报告传统TyG切点9.1（中位数）",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T9",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1列年龄、性别、HbA1c等调整变量",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T10",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计为回顾队列，非横断面/病例对照",
+   "status": "T",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T11",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述 Methods 排除标准(5)已报告重复发表/重叠队列的处理规则（仅保留样本量最大者），但表 1 与结果未逐研究报告本研究的队列重叠核查结果",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T12",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "仅中位数二分类（2类），未纳入剂量反应分析",
+   "status": "F",
+   "unit": "Sbriscia 2025"
+  },
+  {
+   "criterion": "T1",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：平均年龄67.9岁，高血压成人队列",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：Q4:Q1四分位分类；PAD 161例",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "Q4:Q1比较，最低四分位为参照",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T4",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：血运重建或客观确诊PAD；基线无PAD",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T5",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表1：Post-hoc；正文称临床试验事后分析（纳入推断）",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T6",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断：英文同行评审全文人体研究",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T7",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1平均67.9岁，高血压成人队列",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T8",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1报告传统TyG切点8.9（Q4:Q1）",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T9",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1列年龄、性别、Framingham评分等调整变量",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T10",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计为试验事后分析，非排除设计",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T11",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述 Methods 排除标准(5)已报告重复发表/重叠队列的处理规则（仅保留样本量最大者），但表 1 与结果未逐研究报告本研究的队列重叠核查结果",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T12",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "结果纳入剂量反应（4研究17类）；本研究报告四分位",
+   "status": "T",
+   "unit": "Xiao 2025"
+  },
+  {
+   "criterion": "T1",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：平均年龄56.5岁，社区成人队列",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：Q4:Q1四分位分类；PAD 6212例",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "Q4:Q1比较，最低四分位为参照",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T4",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1：自报、ICD-9/10或OPCS-4编码；基线无PAD",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计：前瞻性队列（PC）",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T6",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "纳入推断：英文同行评审全文人体研究",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T7",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1平均56.5岁，社区成人队列",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T8",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1报告传统TyG切点9.1（Q4:Q1）",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T9",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1列年龄、性别、Townsend指数等调整变量",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T10",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表1设计为前瞻队列，非横断面/病例对照",
+   "status": "T",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T11",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "综述 Methods 排除标准(5)已报告重复发表/重叠队列的处理规则（仅保留样本量最大者），但表 1 与结果未逐研究报告本研究的队列重叠核查结果",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Zhao 2026"
+  },
+  {
+   "criterion": "T12",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "结果纳入剂量反应（4研究17类）；本研究报告四分位",
+   "status": "T",
+   "unit": "Zhao 2026"
+  }
+ ],
+ "Lixa": [
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Bishop"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Liu"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表 2 髋臼栏全为缺失；正文仅汇总称 10 项用 Letournel、其余用 AO（未点名）；AO 62A/62B/62C 合计 47 例，较 Perumal 23 + Hammad 27 = 50 例少 3 例，属综述层面推断",
+   "status": "T",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Perumal"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Cannada"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表 2 髋臼栏全为缺失；正文仅汇总称 10 项用 Letournel、其余用 AO（未点名）；AO 62A/62B/62C 合计 47 例，较 Perumal 23 + Hammad 27 = 50 例少 3 例，属综述层面推断",
+   "status": "T",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Hammad"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Meena"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "明确标注病例对照研究",
+   "status": "T",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；14例浮动髋为病例组",
+   "status": "T",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "病例对照研究，非排除设计",
+   "status": "T",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；病例组type B，对照无股骨骨折",
+   "status": "T",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Wong"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Yang"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Liebergall"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；股骨+髋臼同侧同时骨折",
+   "status": "T",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；未见type A混入记录",
+   "status": "T",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Zamora-Navas"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；11例中提取4例，均有髋臼+股骨骨折",
+   "status": "T",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "原文11例仅提取4例，余例是否type A未说明",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Siavashi"
+  },
+  {
+   "criterion": "I1 设计为病例对照、回顾性队列或前瞻性研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；摘要称回顾性队列，结果称病例系列",
+   "status": "T",
+   "unit": "Cech"
+  },
+  {
+   "criterion": "I2 股骨与髋臼同侧、同时发生的创伤性骨折",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；69例中提取3例，均有髋臼+股骨骨折",
+   "status": "T",
+   "unit": "Cech"
+  },
+  {
+   "criterion": "I3 报告髋臼骨折分类（AO 或 Letournel）与股骨骨折分类（AO）",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表2有Letournel髋臼分类及AO股骨分类",
+   "status": "T",
+   "unit": "Cech"
+  },
+  {
+   "criterion": "I4 排除系统综述/meta 分析、范围综述、病例报告、尸体研究、生物力学研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；按病例系列纳入，非排除设计",
+   "status": "T",
+   "unit": "Cech"
+  },
+  {
+   "criterion": "I5 排除含浮动髋 type A 病例且无法获得仅 type B 数据的研究",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "原文69例仅提取3例，余例是否type A未说明",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Cech"
+  },
+  {
+   "criterion": "I6 排除病理性骨折、肿瘤或感染性疾病、慢性损伤患者",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "纳入推断；表内无此类人群记录",
+   "status": "T",
+   "unit": "Cech"
+  },
+  {
+   "criterion": "I7 IPD 分析仅纳入在正文或表格中报告逐例患者数据的研究",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "仅称7/12项有逐例数据（112例），未列名单",
+   "reason": "见历史说明，未追认核查深度",
+   "status": "U",
+   "unit": "Cech"
+  }
+ ],
+ "Ren": [
+  {
+   "criterion": "R1",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "表 1 人群为“NSCLC or lung metastasis”；是否仅 NSCLC 亚组进入分析未报告",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R4",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R6",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R7",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R8",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表 1 未报告该试验的合并症排除标准",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "BRAVO"
+  },
+  {
+   "criterion": "R1",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R4",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R6",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R7",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R8",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表 1 未报告该试验的合并症排除标准",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "RVlob"
+  },
+  {
+   "criterion": "R1",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R4",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R6",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R7",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R8",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表 1 未报告该试验的合并症排除标准",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "Catelli"
+  },
+  {
+   "criterion": "R1",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R4",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R6",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R7",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R8",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表 1 未报告该试验的合并症排除标准",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "RAVAL"
+  },
+  {
+   "criterion": "R1",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R2",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R3",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R4",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R5",
+   "depth": "历史编码 E1",
+   "ev": "E1",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R6",
+   "depth": "历史编码 E0",
+   "ev": "E0",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R7",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "由零F和逐格U名单重构",
+   "status": "T",
+   "unit": "ROMAN"
+  },
+  {
+   "criterion": "R8",
+   "depth": "历史编码 E2",
+   "ev": "E2",
+   "note": "表 1 未报告该试验的合并症排除标准",
+   "reason": "指定范围未见",
+   "status": "U",
+   "unit": "ROMAN"
+  }
+ ]
+}

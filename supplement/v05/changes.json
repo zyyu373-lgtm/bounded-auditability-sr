@@ -1,0 +1,13 @@
+{
+ "alltime-endo": {"atoms":{"added":["S33/T2"],"lost":["S42/T2"]},"keys":{"added":[33],"lost":[42]},"reports":{"added":["S33"],"lost":["S42"]},"transition":{"F→F":91,"T→T":10,"T→U":1,"U→T":1,"U→U":281}},
+ "any-any_arm": {"atoms":{"added":[],"lost":["S22/T1","S24/T2","S31/T2","S35/T2","S36/T2","S46/T2","S46/T3"]},"keys":{"added":[],"lost":[22,31]},"reports":{"added":[],"lost":["S22","S31"]},"transition":{"F→F":92,"T→T":4,"T→U":7,"U→U":281}},
+ "arm-arm22": {"atoms":{"added":[],"lost":[]},"keys":{"added":[],"lost":[]},"reports":{"added":[],"lost":[]},"transition":{"F→F":91,"T→T":4,"U→F":3,"U→U":286}},
+ "old-oldarm": {"atoms":{"added":[],"lost":["S22/T1","S24/T2","S33/T2","S35/T2","S36/T2"]},"keys":{"added":[],"lost":[22,33]},"reports":{"added":[],"lost":["S22","S33"]},"transition":{"F→F":99,"T→F":5,"T→T":6,"U→F":13,"U→U":261}},
+ "old-record": {"atoms":{"added":["S46/T2"],"lost":["S33/T2","S42/T2"]},"keys":{"added":[],"lost":[33,42]},"reports":{"added":[],"lost":["S33","S42"]},"transition":{"F→F":91,"F→U":8,"T→T":9,"T→U":2,"U→T":1,"U→U":273}},
+ "old-swap": {"atoms":{"added":["S46/T2"],"lost":["S42/T2"]},"keys":{"added":[],"lost":[42]},"reports":{"added":[],"lost":["S42"]},"transition":{"F→F":91,"F→U":8,"T→T":10,"T→U":1,"U→T":1,"U→U":273}},
+ "pure-any": {"atoms":{"added":["S46/T3"],"lost":[]},"keys":{"added":[],"lost":[]},"reports":{"added":[],"lost":[]},"transition":{"F→F":92,"T→T":10,"U→T":1,"U→U":281}},
+ "pure-pure_arm": {"atoms":{"added":[],"lost":["S22/T1","S24/T2","S31/T2","S35/T2","S36/T2","S46/T2"]},"keys":{"added":[],"lost":[22,31]},"reports":{"added":[],"lost":["S22","S31"]},"transition":{"F→F":92,"T→T":4,"T→U":6,"U→U":282}},
+ "record-arm": {"atoms":{"added":[],"lost":["S22/T1","S24/T2","S31/T2","S35/T2","S36/T2","S46/T2"]},"keys":{"added":[],"lost":[22,31]},"reports":{"added":[],"lost":["S22","S31"]},"transition":{"F→F":91,"T→T":4,"T→U":6,"U→U":283}},
+ "record-pure": {"atoms":{"added":[],"lost":[]},"keys":{"added":[],"lost":[]},"reports":{"added":[],"lost":[]},"transition":{"F→F":91,"T→T":10,"U→F":1,"U→U":282}},
+ "title-record": {"atoms":{"added":["S24/P4","S35/P4","S36/P4","S46/T2"],"lost":[]},"keys":{"added":[],"lost":[]},"reports":{"added":[],"lost":[]},"transition":{"F→F":90,"T→T":6,"U→F":1,"U→T":4,"U→U":283}}
+}
